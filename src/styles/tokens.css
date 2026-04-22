@@ -1,0 +1,259 @@
+/* Dusty Design System – CSS Custom Properties */
+
+:root {
+  /* ─── Color Primitives ─── */
+  --color-slate-100: #f7f7f7;
+  --color-slate-200: #dcdbdb;
+  --color-slate-300: #c0bebf;
+  --color-slate-400: #a4a2a3;
+  --color-slate-500: #888587;
+  --color-slate-600: #6c696a;
+  --color-slate-700: #504d4e;
+  --color-slate-800: #333132;
+  --color-slate-900: #232122;
+  --color-slate-1000: #121212;
+
+  --color-brand-100: #faf7f5;
+  --color-brand-200: #eedccd;
+  --color-brand-300: #eac09e;
+  --color-brand-400: #eca367;
+  --color-brand-500: #f6862a;
+  --color-brand-600: #dd6d10;
+  --color-brand-700: #a95612;
+  --color-brand-800: #783f11;
+  --color-brand-900: #49280d;
+  --color-brand-1000: #1d1106;
+
+  --color-red-100: #faf5f5;
+  --color-red-200: #e9c8c8;
+  --color-red-300: #df9495;
+  --color-red-400: #dc595b;
+  --color-red-500: #d91d20;
+  --color-red-600: #af1d1f;
+  --color-red-700: #871b1c;
+  --color-red-800: #611618;
+  --color-red-900: #3d1011;
+  --color-red-1000: #1b0809;
+
+  --color-yellow-100: #fffbeb;
+  --color-yellow-200: #fff1c2;
+  --color-yellow-300: #ffe8a3;
+  --color-yellow-400: #e8b931;
+  --color-yellow-500: #e5a000;
+  --color-yellow-600: #bf6a02;
+  --color-yellow-700: #975102;
+  --color-yellow-800: #682d03;
+  --color-yellow-900: #522504;
+  --color-yellow-1000: #401b01;
+
+  --color-green-100: #f6f9f8;
+  --color-green-200: #cee1de;
+  --color-green-300: #a2cec6;
+  --color-green-400: #71bfb1;
+  --color-green-500: #43ad9b;
+  --color-green-600: #3a8d7f;
+  --color-green-700: #306e63;
+  --color-green-800: #255049;
+  --color-green-900: #19332f;
+  --color-green-1000: #0c1715;
+
+  --color-blue-100: #f6f8f9;
+  --color-blue-200: #ccd8de;
+  --color-blue-300: #9db9c9;
+  --color-blue-400: #6a9cb7;
+  --color-blue-500: #417c9b;
+  --color-blue-600: #38677f;
+  --color-blue-700: #2f5163;
+  --color-blue-800: #243c49;
+  --color-blue-900: #192830;
+  --color-blue-1000: #0d1317;
+
+  --color-gray-100: #f7f7f7;
+  --color-gray-200: #dfdede;
+  --color-gray-300: #c6c5c4;
+  --color-gray-400: #aeada9;
+  --color-gray-500: #96948f;
+  --color-gray-600: #7c7a75;
+  --color-gray-700: #62605c;
+  --color-gray-800: #474643;
+  --color-gray-900: #2d2c2b;
+  --color-gray-1000: #121211;
+
+  /* ─── Semantic: Surface ─── */
+  --surface-page: #ffffff;
+  --surface-raised: #f7f7f7;
+  --surface-overlay: #dcdbdb;
+  --surface-sunken: rgba(0, 0, 0, 0.05);
+  --surface-floating: #ffffff;
+  --surface-inverse: #232122;
+  --surface-accent-subtle: #faf7f5;
+  --surface-accent-strong: #f6862a;
+  --surface-status-positive: #f6f9f8;
+  --surface-status-warning: #fffbeb;
+  --surface-status-danger: #faf5f5;
+  --surface-status-info: #f6f8f9;
+
+  /* ─── Semantic: Brand ─── */
+  --color-brand-default: #f6862a;
+  --color-brand-hover: #dd6d10;
+  --color-brand-pressed: #a95612;
+  --color-brand-subtle: #faf7f5;
+  --color-brand-text: #783f11;
+  --color-brand-on-brand: #faf7f5;
+  --color-brand-border: #f6862a;
+  --color-brand-inverse: #ffffff;
+
+  /* ─── Semantic: Secondary ─── */
+  --color-secondary-default: #504d4e;
+  --color-secondary-hover: #232122;
+  --color-secondary-pressed: #121212;
+  --color-secondary-subtle: #dcdbdb;
+  --color-secondary-text: #474643;
+  --color-secondary-on: #f7f7f7;
+  --color-secondary-border: #c0bebf;
+
+  /* ─── Semantic: Text ─── */
+  --text-default: #2d2c2b;
+  --text-subtle: #96948f;
+  --text-muted: #aeada9;
+  --text-disabled: #aeada9;
+  --text-tertiary: #c6c5c4;
+  --text-on-inverse: #ffffff;
+  --text-on-brand: #faf7f5;
+  --text-accent: #783f11;
+  --text-positive: #255049;
+  --text-warning: #522504;
+  --text-danger: #871b1c;
+  --text-info: #243c49;
+
+  /* ─── Semantic: Border ─── */
+  --border-default: #c0bebf;
+  --border-strong: #504d4e;
+  --border-subtle: #dcdbdb;
+  --border-disabled: #c0bebf;
+  --border-brand: #f6862a;
+  --border-focus: #f6862a;
+  --border-positive: #43ad9b;
+  --border-warning: #e8b931;
+  --border-danger: #d91d20;
+  --border-info: #417c9b;
+
+  /* ─── Semantic: Icon ─── */
+  --icon-default: #232122;
+  --icon-subtle: #888587;
+  --icon-muted: #a4a2a3;
+  --icon-disabled: #a4a2a3;
+  --icon-on-inverse: #ffffff;
+  --icon-accent: #a95612;
+  --icon-positive: #306e63;
+  --icon-warning: #6c696a;
+  --icon-danger: #871b1c;
+  --icon-info: #243c49;
+
+  /* ─── Semantic: Status ─── */
+  --color-positive: #43ad9b;
+  --color-positive-hover: #3a8d7f;
+  --color-positive-subtle: #f6f9f8;
+  --color-positive-text: #255049;
+  --color-positive-on: #ffffff;
+
+  --color-warning: #e8b931;
+  --color-warning-hover: #e5a000;
+  --color-warning-subtle: #fffbeb;
+  --color-warning-text: #522504;
+  --color-warning-on: #2d2c2b;
+
+  --color-danger: #d91d20;
+  --color-danger-hover: #af1d1f;
+  --color-danger-subtle: #faf5f5;
+  --color-danger-text: #871b1c;
+  --color-danger-on: #ffffff;
+
+  --color-info: #417c9b;
+  --color-info-hover: #38677f;
+  --color-info-subtle: #f6f8f9;
+  --color-info-text: #243c49;
+  --color-info-on: #ffffff;
+
+  /* ─── Semantic: Disabled ─── */
+  --disabled-bg: #c0bebf;
+  --disabled-surface: #f7f7f7;
+  --disabled-text: #aeada9;
+  --disabled-border: #c0bebf;
+  --disabled-icon: #aeada9;
+
+  /* ─── Semantic: Link ─── */
+  --link-default: #a95612;
+  --link-hover: #783f11;
+  --link-pressed: #49280d;
+  --link-visited: #7c7a75;
+  --link-inverse: #ffffff;
+  --link-disabled: #aeada9;
+
+  /* ─── Semantic: Divider ─── */
+  --divider-default: #dcdbdb;
+  --divider-subtle: #f7f7f7;
+  --divider-strong: #c0bebf;
+  --divider-inverse: rgba(255, 255, 255, 0.10);
+
+  /* ─── Focus ─── */
+  --focus-ring: #f6862a;
+  --focus-ring-inverse: #ffffff;
+
+  /* ─── Overlay ─── */
+  --overlay-dark-soft: rgba(0, 0, 0, 0.20);
+  --overlay-dark-default: rgba(0, 0, 0, 0.40);
+  --overlay-dark-blanket: rgba(0, 0, 0, 0.70);
+  --overlay-dark-strong: rgba(0, 0, 0, 0.80);
+  --overlay-light-soft: rgba(255, 255, 255, 0.10);
+  --overlay-light-default: rgba(255, 255, 255, 0.40);
+  --overlay-light-scrim: rgba(255, 255, 255, 0.85);
+
+  /* ─── Data Visualization ─── */
+  --data-01: #f6862a;
+  --data-02: #417c9b;
+  --data-03: #43ad9b;
+  --data-04: #e5a000;
+  --data-05: #d91d20;
+  --data-06: #855f79;
+
+  /* ─── Spacing ─── */
+  --space-0: 0px;
+  --space-50: 2px;
+  --space-100: 4px;
+  --space-150: 6px;
+  --space-200: 8px;
+  --space-300: 12px;
+  --space-400: 16px;
+  --space-600: 24px;
+  --space-800: 32px;
+  --space-1200: 48px;
+  --space-1600: 64px;
+  --space-2400: 96px;
+  --space-4000: 160px;
+
+  /* ─── Border Radius ─── */
+  --radius-none: 0px;
+  --radius-s: 4px;
+  --radius-m: 8px;
+  --radius-l: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ─── Stroke ─── */
+  --stroke-border: 1px;
+  --stroke-border-75: 0.75px;
+  --stroke-border-150: 1.5px;
+  --stroke-border-200: 2px;
+  --stroke-border-300: 3px;
+  --stroke-focus-ring: 2px;
+
+  /* ─── Icon Sizes ─── */
+  --icon-size-sm: 24px;
+  --icon-size-md: 32px;
+  --icon-size-lg: 40px;
+
+  /* ─── Typography ─── */
+  --font-sans: Inter, system-ui, -apple-system, sans-serif;
+  --font-serif: Bitter, Georgia, serif;
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@dusty/design-system",
+  "version": "0.1.0",
+  "description": "Dusty Design System – React component library",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.4.0"
+  },
+  "keywords": ["dusty", "design-system", "react", "components"],
+  "license": "MIT"
+}
