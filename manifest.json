@@ -1,0 +1,7 @@
+{
+  "name": "Create Green Circle",
+  "id": "create-green-circle",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"]
+}
