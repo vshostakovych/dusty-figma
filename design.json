@@ -1,0 +1,537 @@
+{
+  "document": {
+    "id": "0:0",
+    "name": "Document",
+    "type": "DOCUMENT",
+    "children": [
+      {
+        "id": "0:1",
+        "name": "Page 1",
+        "type": "CANVAS",
+        "backgroundColor": { "r": 0.9, "g": 0.9, "b": 0.9, "a": 1 },
+        "children": [
+          {
+            "id": "1:1",
+            "name": "Login Screen",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "backgroundColor": { "r": 1, "g": 1, "b": 1, "a": 1 },
+            "cornerRadius": 0,
+            "clipsContent": true,
+            "children": [
+              {
+                "id": "1:2",
+                "name": "Header",
+                "type": "FRAME",
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 100,
+                "backgroundColor": { "r": 0.2, "g": 0.4, "b": 0.9, "a": 1 },
+                "children": [
+                  {
+                    "id": "1:3",
+                    "name": "App Title",
+                    "type": "TEXT",
+                    "x": 20,
+                    "y": 40,
+                    "width": 350,
+                    "height": 40,
+                    "characters": "Dusty",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 700,
+                      "fontSize": 32,
+                      "textAlignHorizontal": "CENTER",
+                      "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "1:4",
+                "name": "Content",
+                "type": "FRAME",
+                "x": 24,
+                "y": 140,
+                "width": 342,
+                "height": 520,
+                "backgroundColor": { "r": 1, "g": 1, "b": 1, "a": 0 },
+                "children": [
+                  {
+                    "id": "1:5",
+                    "name": "Welcome Text",
+                    "type": "TEXT",
+                    "x": 0,
+                    "y": 0,
+                    "width": 342,
+                    "height": 56,
+                    "characters": "Welcome back",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 600,
+                      "fontSize": 28,
+                      "textAlignHorizontal": "LEFT",
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.1, "g": 0.1, "b": 0.1, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "1:6",
+                    "name": "Subtitle",
+                    "type": "TEXT",
+                    "x": 0,
+                    "y": 64,
+                    "width": 342,
+                    "height": 24,
+                    "characters": "Sign in to continue",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 400,
+                      "fontSize": 16,
+                      "textAlignHorizontal": "LEFT",
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.5, "g": 0.5, "b": 0.5, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "1:7",
+                    "name": "Email Input",
+                    "type": "FRAME",
+                    "x": 0,
+                    "y": 120,
+                    "width": 342,
+                    "height": 56,
+                    "cornerRadius": 12,
+                    "fills": [{ "type": "SOLID", "color": { "r": 0.96, "g": 0.96, "b": 0.97, "a": 1 } }],
+                    "strokes": [{ "type": "SOLID", "color": { "r": 0.88, "g": 0.88, "b": 0.9, "a": 1 } }],
+                    "strokeWeight": 1,
+                    "children": [
+                      {
+                        "id": "1:8",
+                        "name": "Email Placeholder",
+                        "type": "TEXT",
+                        "x": 16,
+                        "y": 16,
+                        "width": 310,
+                        "height": 24,
+                        "characters": "Email address",
+                        "style": {
+                          "fontFamily": "Inter",
+                          "fontWeight": 400,
+                          "fontSize": 16,
+                          "fills": [{ "type": "SOLID", "color": { "r": 0.6, "g": 0.6, "b": 0.65, "a": 1 } }]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1:9",
+                    "name": "Password Input",
+                    "type": "FRAME",
+                    "x": 0,
+                    "y": 192,
+                    "width": 342,
+                    "height": 56,
+                    "cornerRadius": 12,
+                    "fills": [{ "type": "SOLID", "color": { "r": 0.96, "g": 0.96, "b": 0.97, "a": 1 } }],
+                    "strokes": [{ "type": "SOLID", "color": { "r": 0.88, "g": 0.88, "b": 0.9, "a": 1 } }],
+                    "strokeWeight": 1,
+                    "children": [
+                      {
+                        "id": "1:10",
+                        "name": "Password Placeholder",
+                        "type": "TEXT",
+                        "x": 16,
+                        "y": 16,
+                        "width": 310,
+                        "height": 24,
+                        "characters": "Password",
+                        "style": {
+                          "fontFamily": "Inter",
+                          "fontWeight": 400,
+                          "fontSize": 16,
+                          "fills": [{ "type": "SOLID", "color": { "r": 0.6, "g": 0.6, "b": 0.65, "a": 1 } }]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1:11",
+                    "name": "Sign In Button",
+                    "type": "FRAME",
+                    "x": 0,
+                    "y": 280,
+                    "width": 342,
+                    "height": 56,
+                    "cornerRadius": 12,
+                    "fills": [{ "type": "SOLID", "color": { "r": 0.2, "g": 0.4, "b": 0.9, "a": 1 } }],
+                    "children": [
+                      {
+                        "id": "1:12",
+                        "name": "Button Label",
+                        "type": "TEXT",
+                        "x": 0,
+                        "y": 16,
+                        "width": 342,
+                        "height": 24,
+                        "characters": "Sign In",
+                        "style": {
+                          "fontFamily": "Inter",
+                          "fontWeight": 600,
+                          "fontSize": 16,
+                          "textAlignHorizontal": "CENTER",
+                          "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1:13",
+                    "name": "Forgot Password",
+                    "type": "TEXT",
+                    "x": 0,
+                    "y": 356,
+                    "width": 342,
+                    "height": 24,
+                    "characters": "Forgot password?",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 400,
+                      "fontSize": 14,
+                      "textAlignHorizontal": "CENTER",
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.2, "g": 0.4, "b": 0.9, "a": 1 } }]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2:1",
+            "name": "Home Screen",
+            "type": "FRAME",
+            "x": 440,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "backgroundColor": { "r": 0.97, "g": 0.97, "b": 0.98, "a": 1 },
+            "clipsContent": true,
+            "children": [
+              {
+                "id": "2:2",
+                "name": "Top Bar",
+                "type": "FRAME",
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 80,
+                "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }],
+                "children": [
+                  {
+                    "id": "2:3",
+                    "name": "Greeting",
+                    "type": "TEXT",
+                    "x": 24,
+                    "y": 24,
+                    "width": 200,
+                    "height": 32,
+                    "characters": "Good morning!",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 700,
+                      "fontSize": 22,
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.1, "g": 0.1, "b": 0.1, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "2:4",
+                    "name": "Avatar",
+                    "type": "ELLIPSE",
+                    "x": 334,
+                    "y": 20,
+                    "width": 40,
+                    "height": 40,
+                    "fills": [{ "type": "SOLID", "color": { "r": 0.2, "g": 0.4, "b": 0.9, "a": 1 } }]
+                  }
+                ]
+              },
+              {
+                "id": "2:5",
+                "name": "Card - Featured",
+                "type": "FRAME",
+                "x": 24,
+                "y": 104,
+                "width": 342,
+                "height": 180,
+                "cornerRadius": 16,
+                "fills": [{ "type": "SOLID", "color": { "r": 0.2, "g": 0.4, "b": 0.9, "a": 1 } }],
+                "children": [
+                  {
+                    "id": "2:6",
+                    "name": "Card Title",
+                    "type": "TEXT",
+                    "x": 20,
+                    "y": 24,
+                    "width": 302,
+                    "height": 32,
+                    "characters": "Your Daily Summary",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 700,
+                      "fontSize": 20,
+                      "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "2:7",
+                    "name": "Card Body",
+                    "type": "TEXT",
+                    "x": 20,
+                    "y": 64,
+                    "width": 302,
+                    "height": 48,
+                    "characters": "3 tasks due today\n2 new notifications",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 400,
+                      "fontSize": 14,
+                      "lineHeightPx": 24,
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.85, "g": 0.9, "b": 1, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "2:8",
+                    "name": "View All Button",
+                    "type": "FRAME",
+                    "x": 20,
+                    "y": 132,
+                    "width": 100,
+                    "height": 32,
+                    "cornerRadius": 8,
+                    "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 0.2 } }],
+                    "children": [
+                      {
+                        "id": "2:9",
+                        "name": "View All Label",
+                        "type": "TEXT",
+                        "x": 0,
+                        "y": 6,
+                        "width": 100,
+                        "height": 20,
+                        "characters": "View all",
+                        "style": {
+                          "fontFamily": "Inter",
+                          "fontWeight": 600,
+                          "fontSize": 13,
+                          "textAlignHorizontal": "CENTER",
+                          "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "2:10",
+                "name": "Section Title",
+                "type": "TEXT",
+                "x": 24,
+                "y": 308,
+                "width": 200,
+                "height": 28,
+                "characters": "Recent Activity",
+                "style": {
+                  "fontFamily": "Inter",
+                  "fontWeight": 600,
+                  "fontSize": 18,
+                  "fills": [{ "type": "SOLID", "color": { "r": 0.1, "g": 0.1, "b": 0.1, "a": 1 } }]
+                }
+              },
+              {
+                "id": "2:11",
+                "name": "List Item 1",
+                "type": "FRAME",
+                "x": 24,
+                "y": 352,
+                "width": 342,
+                "height": 68,
+                "cornerRadius": 12,
+                "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }],
+                "children": [
+                  {
+                    "id": "2:12",
+                    "name": "Icon BG",
+                    "type": "RECTANGLE",
+                    "x": 16,
+                    "y": 14,
+                    "width": 40,
+                    "height": 40,
+                    "cornerRadius": 10,
+                    "fills": [{ "type": "SOLID", "color": { "r": 0.9, "g": 0.93, "b": 1, "a": 1 } }]
+                  },
+                  {
+                    "id": "2:13",
+                    "name": "Item Title",
+                    "type": "TEXT",
+                    "x": 72,
+                    "y": 14,
+                    "width": 220,
+                    "height": 20,
+                    "characters": "Design Review",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 600,
+                      "fontSize": 14,
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.1, "g": 0.1, "b": 0.1, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "2:14",
+                    "name": "Item Subtitle",
+                    "type": "TEXT",
+                    "x": 72,
+                    "y": 36,
+                    "width": 220,
+                    "height": 18,
+                    "characters": "2 hours ago",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 400,
+                      "fontSize": 12,
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.6, "g": 0.6, "b": 0.65, "a": 1 } }]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "2:15",
+                "name": "List Item 2",
+                "type": "FRAME",
+                "x": 24,
+                "y": 432,
+                "width": 342,
+                "height": 68,
+                "cornerRadius": 12,
+                "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }],
+                "children": [
+                  {
+                    "id": "2:16",
+                    "name": "Icon BG",
+                    "type": "RECTANGLE",
+                    "x": 16,
+                    "y": 14,
+                    "width": 40,
+                    "height": 40,
+                    "cornerRadius": 10,
+                    "fills": [{ "type": "SOLID", "color": { "r": 0.9, "g": 1, "b": 0.95, "a": 1 } }]
+                  },
+                  {
+                    "id": "2:17",
+                    "name": "Item Title",
+                    "type": "TEXT",
+                    "x": 72,
+                    "y": 14,
+                    "width": 220,
+                    "height": 20,
+                    "characters": "Sprint Planning",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 600,
+                      "fontSize": 14,
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.1, "g": 0.1, "b": 0.1, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "2:18",
+                    "name": "Item Subtitle",
+                    "type": "TEXT",
+                    "x": 72,
+                    "y": 36,
+                    "width": 220,
+                    "height": 18,
+                    "characters": "Yesterday",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 400,
+                      "fontSize": 12,
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.6, "g": 0.6, "b": 0.65, "a": 1 } }]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "2:19",
+                "name": "Bottom Tab Bar",
+                "type": "FRAME",
+                "x": 0,
+                "y": 768,
+                "width": 390,
+                "height": 76,
+                "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1, "a": 1 } }],
+                "children": [
+                  {
+                    "id": "2:20",
+                    "name": "Tab Home",
+                    "type": "TEXT",
+                    "x": 25,
+                    "y": 24,
+                    "width": 72,
+                    "height": 20,
+                    "characters": "Home",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 600,
+                      "fontSize": 12,
+                      "textAlignHorizontal": "CENTER",
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.2, "g": 0.4, "b": 0.9, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "2:21",
+                    "name": "Tab Tasks",
+                    "type": "TEXT",
+                    "x": 135,
+                    "y": 24,
+                    "width": 72,
+                    "height": 20,
+                    "characters": "Tasks",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 400,
+                      "fontSize": 12,
+                      "textAlignHorizontal": "CENTER",
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.6, "g": 0.6, "b": 0.65, "a": 1 } }]
+                    }
+                  },
+                  {
+                    "id": "2:22",
+                    "name": "Tab Profile",
+                    "type": "TEXT",
+                    "x": 245,
+                    "y": 24,
+                    "width": 72,
+                    "height": 20,
+                    "characters": "Profile",
+                    "style": {
+                      "fontFamily": "Inter",
+                      "fontWeight": 400,
+                      "fontSize": 12,
+                      "textAlignHorizontal": "CENTER",
+                      "fills": [{ "type": "SOLID", "color": { "r": 0.6, "g": 0.6, "b": 0.65, "a": 1 } }]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "schemaVersion": 0,
+  "styles": {},
+  "componentSets": {},
+  "components": {}
+}
